@@ -9,7 +9,7 @@
   <br />
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-0000AA?style=for-the-badge&logo=vercel&logoColor=white)](https://nilsu-exe.github.io)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0000AA?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/nilsu-doganci-761138232)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0000AA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nilsu-doganci-761138232)
   [![Email](https://img.shields.io/badge/Email-0000AA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:doganci.nilsu@gmail.com)
 
 </div>
